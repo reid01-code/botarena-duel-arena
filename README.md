@@ -1,9 +1,5 @@
 # BotArena
 
-[![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?ref=wtxbaxzn)
-[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/reid01-code/botarena-duel-arena/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?ref=wtxbaxzn)
-[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/reid01-code/botarena-duel-arena/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?ref=wtxbaxzn)
-
 A complete, offline browser app in which autonomous bot strategies compete in
 **replayable duels**. Watch a duel order by order, replay a loss move by move
 from its seed, run a round-robin leaderboard, and compare two versions of your
